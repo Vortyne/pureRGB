@@ -2,7 +2,7 @@
 
 ![covers](/box_art/PureRGB_Covers.png?raw=true)
 
-An enhancement of Pokémon Red, Green, and Blue made by a purist based on the pokered disassembly.
+An enhancement of Pokémon Red, Green, and Blue made by a purist, based on the pokered disassembly.
 
 To download the latest version of this romhack, [**go here**](https://github.com/Vortyne/pureRGB/releases/latest)
 
