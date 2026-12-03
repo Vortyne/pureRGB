@@ -16,8 +16,10 @@ If you played through the romhack and want to leave a review, you can review it 
 
 This is a purist's enhancement of Pokemon Red/Blue/Green. The goal is to enhance the original games for excellent replayability without bringing in mechanics, moves, sprites, visuals, type matchups, or pokemon that were introduced in later games. 
 - It makes the bulk of the 151 original pokemon all more obtainable and usable in the early game, with better movesets and more balanced stats. 
-- Many moves in the game were rebalanced or modified. When I say "rebalanced", I mean "the useless things were made more useful!" 
-- There are more bug, poison, and ghost type moves available. The focus is on getting a useful set of moves available for every single pokemon in the game. 
+- Many moves in the game were rebalanced or modified. When I say "rebalanced", I mean "the useless things were made more useful!" For clarity, there are 165 moves in the original game, 56 are exactly the same, 23 are effectively the same (slight accuracy or power tweak), 61 have minor changes or minor added effects (different type, different power), and 25 have more considerably different effects than their original ones and are more heavily modified. So most of the moves only have minor changes or no changes at all.
+- There are more bug, poison, and ghost type moves available. The focus is on getting a useful set of moves available for every single pokemon in the game.
+- There are 5 added moves, based on beta development moves, that replace moves people would never use. (TAKE DOWN, CONSTRICT, KINESIS, FURY SWIPES, SLAM) These are the only "new" moves.
+- COUNTER was replaced by DRAIN PUNCH, RAZOR WIND was replaced by ROOST. These are the only moves from later games. These were permitted as they use effects that already existed in gen 1 games, and make movepools a bit more interesting.
 - Front sprites were updated to be just about the best set of sprites from Red/Green/Blue/Spaceworld 1997 overall.
 - All 151 pokemon are obtainable in all versions of this hack.
 - HMs are deletable anytime you like and new code to prevent softlocks by deleting them was introduced.
