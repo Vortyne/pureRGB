@@ -19,7 +19,6 @@ This is an enhancement of Pokemon Red/Blue/Green made by a purist. The goal is t
 - Many moves in the game were rebalanced or modified. When I say "rebalanced", I mean "the useless things were made more useful!" For clarity, there are 165 moves in the original game, in PureRGB, 56 are exactly the same, 23 are effectively the same (slight accuracy or power tweak), 61 have minor changes or minor added effects (changed type, changed power, or added an existing effect), and 25 have more considerably different effects than their original ones and are more heavily modified (Created an entirely new effect, or made more significant changes to the move). So most of the moves only have minor changes or no changes at all.
 - There are more bug, poison, and ghost type moves available. The focus is on getting a useful set of moves available for every single pokemon in the game.
 - There are 5 added moves, based on beta development moves, that replace/repurpose moves people would never/rarely use. (TAKE DOWN, CONSTRICT, KINESIS, FURY SWIPES, SLAM) These are the only "new" moves. Although new wouldn't exactly be the best description, as they're inspired both by those beta moves and the moves they replaced.
-- COUNTER was replaced by DRAIN PUNCH, RAZOR WIND was replaced by ROOST. These are the only moves from later games. These were permitted as they use effects that already existed in gen 1 games, and make movepools a bit more interesting.
 - Front sprites were updated to be just about the best set of sprites from Red/Green/Blue/Spaceworld 1997 overall.
 - All 151 pokemon are obtainable in all versions of this hack.
 - HMs are deletable anytime you like and new code to prevent softlocks by deleting them was introduced.
@@ -34,6 +33,7 @@ This is an enhancement of Pokemon Red/Blue/Green made by a purist. The goal is t
 - There is an arena to rematch gym leaders and other important trainers after becoming CHAMP.
 - Train up low level pokemon to a level cap quickly at CLUBS! You can find these in Vermilion City, Celadon City, and Saffron City. You can turn off this feature.
 - There are multiple secret areas to be found after becoming CHAMP. Bills Garden, Team Rocket / Mewtwo lore, and more...
+- COUNTER was replaced by DRAIN PUNCH, RAZOR WIND was replaced by ROOST. These are the only moves from later games. These were permitted as they use effects that already existed in gen 1 games, and make movepools a bit more interesting.
 - [Many options to enhance the game visually and mechanically were added.](https://github.com/Vortyne/pureRGB/blob/master/FEATURES.md#new-options-in-the-options-menu) **(You must turn them on via the options in-game!)** Including:
   - Switchable color palettes (Choose between original colors, Super Gameboy Colors, or Pokemon Yellow Colors in-game whenever you like! Works on GBC and Super Gameboy. Yes, this romhack has GBC support!)
   - Optional Spaceworld 1997 Back Sprites
