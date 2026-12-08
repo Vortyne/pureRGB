@@ -2,6 +2,11 @@
 
 Want to leave a review? Go [here](https://github.com/Vortyne/pureRGB/issues/new?assignees=&labels=review&projects=&template=review.yml&title=%5BReview%5D%3A+Summarize+your+review+here).
 
+# Review by Skikkipazzii on 2.7.8 - The best gen 1 remake I played
+
+I loved everything about your game. I played it for 40 hours and it's been the best gen 1 experience I had (and I played gen 1 at least 4/5 times before). What hooked the most was probably the amount of cut content, side quests and little easter eggs added to the game, they felt natural and fit well in the pacing and progression of the game.
+Good luck for your future works :)
+
 ### Review by lucas3500-lab on 2.7.6 - Wonderful
 
 I played your game for 50 hours and I’d like to share a few thoughts.
