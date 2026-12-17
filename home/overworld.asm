@@ -1961,7 +1961,7 @@ LoadMapHeader::
 	ld [wCurMapTileset], a
 	ldh [hPreviousTileset], a
 	bit BIT_NO_PREVIOUS_MAP, b
-	ret nz
+	push af ; meldridgenote: FIXED: moved return-if-save-load until after the map header and connections are loaded. This push preserves flags until then.
 	ld hl, MapHeaderPointers
 	ld a, [wCurMap]
 	add a
@@ -2014,6 +2014,10 @@ LoadMapHeader::
 	ld de, wEastConnectionHeader
 	call CopyMapConnectionHeader
 .getObjectDataPointer
+;;;;; meldridgenote: FIXED: return if this is a save load (moved from above)
+	pop af
+	ret nz
+;;;;;
 	hl_deref
 	; hl = base of object data
 	ld de, wMapBackgroundTile
