@@ -9,7 +9,7 @@ LoadTilesetHeader:
 	add a
 	ld b, a
 	add a
-	add b ; a = tileset * 12
+	add b ; a = tileset * TILESET_HEADER_SIZE
 	jr nc, .noCarry
 	inc d
 .noCarry
@@ -17,7 +17,7 @@ LoadTilesetHeader:
 	ld hl, Tilesets
 	add hl, de
 	ld de, wTilesetBank
-	ld c, $b
+	ld c, TILESET_HEADER_SIZE - 1
 .copyTilesetHeaderLoop
 	ld a, [hli]
 	ld [de], a
@@ -60,7 +60,7 @@ ReloadTileAnimsValue::
 	ld hl, Tilesets
 	ld a, [wCurMapTileset]
 	inc a
-	ld bc, 12 ; TILESET_HEADER_SIZE
+	ld bc, TILESET_HEADER_SIZE
 	call AddNTimes
 	dec hl ; last bit of current tileset's data
 	ld a, [hl]
