@@ -38,7 +38,7 @@ SaveFileUpdateCheck::
 	cp INTERNAL_VERSION_2_7_0
 	jr c, BeforeVersion2_7_0SaveFileUpdateScript
 	; TODO: future save file updates go here
-	jr .askPalletWarp
+	jr .mentionUpdateWarp
 .updateSave
 	ld hl, SaveFileUpdateText2
 	rst _PrintText
@@ -63,14 +63,13 @@ SaveFileUpdateCheck::
 	ld hl, SaveFileUpdateCompleteText
 	rst _PrintText
 	call DisplayTextPromptButton
-.askPalletWarp
+.mentionUpdateWarp
 	; last step: set the current internal version so we don't update the save again later
 	ld hl, wGameInternalVersion
 	ld [hl], CURRENT_INTERNAL_VERSION
 	ld hl, SaveFileUpdateWarpText
 	rst _PrintText
-	call YesNoChoice
-	dec a
+	or 1
 	ret
 .exitSaveUpdater
 	scf

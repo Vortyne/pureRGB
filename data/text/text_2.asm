@@ -1897,13 +1897,13 @@ _SaveFileUpdateCompleteText::
 	done
 
 _SaveFileUpdateWarpText::
-	text "If you warp to"
-	line "PALLET TOWN, it"
-	cont "will reduce bugs"
-	cont "from changing"
-	cont "to a new version."
-	para "Warp to PALLET?"
-	done
+	text "To reduce bugs"
+	line "from changing to"
+	cont "a new version,"
+	para "you will warp to"
+	line "your last visited"
+	cont "#MON CENTER."
+	prompt
 
 _MimicNoPointText::
 	text "No point in"

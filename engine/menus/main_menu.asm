@@ -140,8 +140,8 @@ MainMenu:
 	ld a, [wCurMap]
 	cp HALL_OF_FAME
 	jp nz, SpecialEnterMap
-.palletTownWarp
 	xor a ; a = PALLET_TOWN
+.doUpdateWarp
 	ld [wDestinationMap], a
 	ld hl, wStatusFlags6
 	set BIT_FLY_OR_DUNGEON_WARP, [hl]
@@ -171,7 +171,8 @@ MainMenu:
 	jp EnableLCD
 .saveUpdateWarp
 	call .getReadyToLoad
-	jr .palletTownWarp
+	ld a, [wLastBlackoutMap]
+	jr .doUpdateWarp
 
 InitOptions:
 	ld a, TEXT_DELAY_FAST ; TODO: 1 << BIT_FAST_TEXT_DELAY  ?
