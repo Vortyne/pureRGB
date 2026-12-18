@@ -136,7 +136,7 @@ GoodCheckSum:
 	ld [rRAMG], a
 	ret
 
-TryLoadSaveFileIgnoreChecksum: ; unreferenced
+TryLoadSaveFileIgnoreChecksum: ; unreferenced ; TODO: remove?
 ; don't update wSaveFileStatus upon success or failure
 ; don't display warning in case of failed checksum
 	call LoadMainData
